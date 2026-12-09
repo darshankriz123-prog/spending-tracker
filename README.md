@@ -4,7 +4,7 @@ Spending Tracker is a simple, self-contained budgeting website for recording dai
 
 ## Use
 
-Open `index.html` in a modern browser, or visit the deployed GitHub Pages site after deployment completes. No install or build step is needed.
+Open `index.html` in a modern browser, or visit the deployed GitHub Pages site. On mobile, tap **Install app** on the page. The app includes a web app manifest, home-screen icons, and a service worker for offline opening after the first visit. On Android, use the browser menu and choose **Install app** or **Add to Home screen**. On iPhone or iPad, open the site in Safari, tap **Share**, then **Add to Home Screen**. The app shell also caches for offline opening after its first visit. No install or build step is needed.
 
 ## Data and privacy
 
@@ -13,4 +13,6 @@ Spending Tracker stores entries in the browser's local storage on the device whe
 ## Hosting
 
 The included GitHub Actions workflow publishes this static site to GitHub Pages whenever a commit is pushed to `main`. In the repository settings, set Pages' build and deployment source to **GitHub Actions** if it is not already selected.
+
+
 
